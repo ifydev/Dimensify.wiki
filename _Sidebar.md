@@ -1,0 +1,15 @@
+**Dimensify v1.1.0**
+
+- [[Home]]
+- [[Getting started|Getting-Started]]
+- [[World management|World-Management]]
+- [[World generation|World-Generation]]
+- [[World properties|World-Properties]]
+- [[Travel and respawning|Travel-and-Respawning]]
+- [[Portals and links|Portals-and-Dimension-Links]]
+- [[Inventory groups|Inventory-Groups]]
+- [[World access|World-Access]]
+- [[Command permissions|Command-Permissions]]
+- [[Configuration]]
+- [[Backups and recovery|Backups-and-Recovery]]
+- [[Upgrading|Upgrading-to-v1.1.0]]
